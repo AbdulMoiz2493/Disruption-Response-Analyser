@@ -1,0 +1,23 @@
+{
+  "company": "OpenAI",
+  "scores": {
+    "D1": 4,
+    "D2": 5,
+    "D3": 3,
+    "D4": 3,
+    "D5": 3,
+    "D6": 4,
+    "D7": 5,
+    "D8": 3
+  },
+  "evidence_notes": {
+    "D1": "Clear AGI mission; tiered product strategy (API, ChatGPT, Enterprise)",
+    "D2": "Frontier research publishing; red-teaming; Preparedness Framework",
+    "D3": "Research-driven iteration; limited stage-gate; safety-speed tensions",
+    "D4": "Rapid model iteration but governance fragility (Nov 2023 crisis)",
+    "D5": "Declining external publication; strong within research teams",
+    "D6": "2M+ developers on API; Microsoft partnership (~$13B); plugin ecosystem",
+    "D7": "Sustained frontier investment; GPT-4 → o1 → o3 progression",
+    "D8": "Published safety frameworks; but commercial pressure vs. safety tensions"
+  }
+}
